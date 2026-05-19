@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compétences</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+    transition:0.3s;
+}
+
+body{
+    background:#f4f4f4;
+    color:#222;
+}
+
+body.dark{
+    background:#121212;
+    color:white;
+}
+
+nav{
+    background:#1e3c72;
+    padding:20px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+.container{
+    max-width:1100px;
+    margin:60px auto;
+    padding:20px;
+}
+
+.box{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+body.dark .box{
+    background:#1f1f1f;
+}
+
+h1{
+    margin-bottom:25px;
+    font-size:40px;
+    color:#1e3c72;
+    text-align: center;
+    font-weight: 800;
+}
+
+body.dark h1{
+    color:gold;
+}
+
+p{
+    font-size:35px;
+    line-height:1.8;
+}
+
+ol li{
+    font-size: 30px;
+    font-weight: 700;
+    margin-left: 30px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    cursor:pointer;
+    font-weight:bold;
+    font-size: 25px;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:30px;
+    }
+
+    .box{
+        padding:25px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index2.html">Accueil</a>
+
+<a href="apropos.html" target="_blank">À propos</a>
+
+<a href="compétences.html" target="_blank">Compétences</a>
+
+<a href="cursus.html" target="_blank">Cursus</a>
+
+<a href="contact2.html" target="_blank">Contact</a>
+
+<button onclick="darkMode()">🌙Mode sombre</button>
+</nav>
+
+<div class="container">
+
+<div class="box">
+
+<h1>Compétences</h1>
+
+<p>
+    Voici une liste de divers compétences que je possède : 
+
+    <ol>
+        <li>Appliqué au travail</li>
+        <li>Concentration</li>
+        <li>Apprend vite</li>
+        <li>Maîtrise des language informatique
+
+            <ul>
+                <li>HTML 5</li>
+                <li>CSS 3</li>
+                <li>JAVA</li>
+                <li>C</li>
+                <li>PYTHON</li>
+            </ul>
+
+        </li>
+
+    </ol>
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function darkMode(){
+    document.body.classList.toggle("dark");
+}
+
+</script>
+
+</body>
+</html>

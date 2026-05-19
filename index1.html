@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PORTEFOLIO</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f0f2f5;
+}
+
+/* NAVBAR */
+
+nav{
+    background:#1e3c72;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size: 35px;
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    padding:50px 20px;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+}
+
+header h1{
+    margin-bottom:20px;
+}
+
+.search-box{
+    margin-top:20px;
+}
+
+.search-box input{
+    width:300px;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+    font-size:16px;
+}
+
+.search-box button{
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background:gold;
+    font-weight:bold;
+}
+
+/* IMAGE */
+
+.IMAGE{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    width:220px;
+    border-radius:20px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card a{
+    text-decoration:none;
+    color:black;
+}
+
+.circle{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    overflow:hidden;
+    margin:auto;
+    border:5px solid #1e3c72;
+}
+
+.circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:15px;
+}
+
+#message{
+    text-align:center;
+    font-size:22px;
+    color:red;
+    display:none;
+    margin-bottom:30px;
+}
+
+</style>
+</head>
+
+
+
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo"><img src="logo.jpg" alt="logo" height="100" width="150"></div>
+
+<ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="index1.html">Portefolio</a>
+</li>
+</ul>
+
+</nav>
+
+<!-- HEADER -->
+
+<header>
+
+<h1>Galerie Interactive</h1>
+
+<div class="search-box">
+
+<input 
+type="text" 
+id="searchInput" >
+
+<button onclick="searchImage()">Rechercher</button>
+
+</div>
+
+</header>
+
+<!-- MESSAGE -->
+
+<div id="message">
+Aucun résultat trouvé
+</div>
+
+<!-- IMAGE -->
+
+<section class="IMAGE">
+
+<!-- Mr ANGO -->
+
+<div class="card" data-name="SOREL ANGO">
+
+<a href="Ango.html" target="_blank">
+
+<div class="circle">
+<img src="Ango.jpg">
+</div>
+
+<h3>ANGO SOREL</h3>
+
+</a>
+
+</div>
+
+<!-- ATHENA -->
+
+<div class="card" data-name="PAMBOU ATHENA">
+
+<a href="Athena.html" target="_blank">
+
+<div class="circle">
+<img src="AT3.jpeg">
+</div>
+
+<h3>PAMBOU ATHENA</h3>
+
+</a>
+
+</div>
+
+<!-- JOELDY -->
+
+<div class="card" data-name="NGABIE JJOELDY PROVIDENCE">
+
+<a href="Structure.html" target="_blank">
+
+<div class="circle">
+<img src="MON PROFIL .jpg">
+</div>
+
+<h3>NGABIE JOELDY PROVIDENCE</h3>
+
+</a>
+
+</div>
+
+<!-- NAHUMI -->
+
+<div class="card" data-name="BASSONGA NAHUMI">
+
+<a href="nahumi.html" target="_blank">
+
+<div class="circle">
+<img src="Julcia.jpg">
+</div>
+
+<h3>BASSONGA NAHUMI</h3>
+
+</a>
+
+</div>
+
+<!-- JUVIC -->
+
+<div class="card" data-name=" GOMA JUVIC">
+
+<a href="index2.html" target="_blank">
+
+<div class="circle">
+<img src="image2.jpg">
+</div>
+
+<h3>GOMA JUVIC</h3>
+
+</a>
+
+</div>
+
+<!-- SOREL -->
+
+<div class="card" data-name="BEH ASSOGUIA ARMANDE SOREL">
+
+<a href="BEH.html" target="_blank">
+
+<div class="circle">
+<img src="WIN_20260313_03_41_27_Pro.jpg">
+</div>
+
+<h3>BEH ASSOGUIA ARMANDE SOREL</h3>
+
+</a>
+
+</div>
+
+<!-- PAULE -->
+
+<div class="card" data-name="MOUSSA NGALA PAULE">
+
+<a href="paule.html" target="_blank">
+
+<div class="circle">
+<img src="gala.jpg">
+</div>
+
+<h3>MOUSSA NGUALA PAULE</h3>
+
+</a>
+
+</div>
+
+</section>
+
+
+
+
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+</body>
+</html>

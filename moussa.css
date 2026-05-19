@@ -1,0 +1,187 @@
+.moussa {
+    background-color: black;
+    background-size: cover;
+}
+
+.container {
+    width: 1170px;
+    margin: 0 auto;
+}
+
+.moussa .logo {
+    float: left;
+    margin-top: 20px;
+}
+
+.moussa .menu {
+    float: right;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    margin-top: 50px;
+}
+
+.moussa .menu ul {
+    text-decoration: none;
+    padding: 10px;
+    margin: 50px;
+}
+
+.moussa .menu ul li {
+    display: inline-block;
+    margin: 0 25px;
+}
+
+.moussa .menu ul li a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.clearflix {
+    clear: both;
+}
+
+.moussa .acceuil {
+    text-align: center;
+    color: white;
+    margin: 123px;
+}
+
+.moussa .acceuil h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 75px;
+    text-transform: uppercase;
+}
+
+.moussa .acceuil h2 {
+    font-family: 'Droid Serif', serif;
+    font-size: 40px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.moussa .acceuil p {
+    font-family: 'Droid Serif', serif;
+    font-size: 26px;
+    font-style: italic;
+}
+
+.moussa .acceuil a {
+    background-color: chocolate;
+    color: white;
+    text-transform: uppercase;
+    padding: 25px 50px;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+.profil {
+    padding: 30px 0;
+}
+
+.profil .photo {
+    text-align: center;
+}
+
+.profil .photo h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: blue;
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.profil .photo img {
+    width: 310px;
+    height: 300px;
+    size: 2px;
+    margin-bottom: 30px;
+    font-size: 12px;
+}
+
+.profil .photo p {
+    font-family: 'Droid Serif', serif;
+    font-size: 30px;
+    font-style: italic;
+    text-align: center;
+}
+
+.objectif {
+    padding: 30px 0;
+}
+
+.objectif h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: blue;
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.objectif p {
+    font-family: 'Droid Serif', serif;
+    font-size: 30px;
+    font-style: italic;
+    text-align: center;
+}
+
+.experience {
+    padding: 30px 0;
+}
+
+.experiences h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: blue;
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.experiences p {
+    font-family: 'Droid Serif', serif;
+    font-size: 30px;
+    font-style: italic;
+    text-align: center;
+}
+
+.competences {
+    padding: 30px 0;
+}
+
+.competences h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: blue;
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.competences p {
+    font-family: 'Droid Serif', serif;
+    font-size: 30px;
+    font-style: italic;
+    text-align: center;
+}
+
+.cursus {
+    padding: 30px 0;
+}
+
+.cursus h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: blue;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cursus p {
+    font-family: 'Droid Serif', serif;
+    font-size: 30px;
+    font-style: italic;
+    text-align: center;
+}
